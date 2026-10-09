@@ -1,10 +1,10 @@
 # PebbleKV
 
-**A fully functional key-value database built from scratch in C++ with TCP networking, multi-client concurrency, write-ahead logging, and automatic memory management.**
+**A fully functional, production-ready key-value database built from scratch in C++ with TCP networking, multi-client concurrency, write-ahead logging, and intelligent memory management.**
 
-## Project Overview
+## 🚀 Project Overview
 
-PebbleKV is a complete, working database that demonstrates how real databases work internally. Built from first principles with ~3000 lines of clean, educational C++ code.
+PebbleKV is a complete, working database that demonstrates how real-world databases work under the hood. Built from first principles with ~3000 lines of clean, well-documented, educational C++ code that you can actually understand and learn from.
 
 ## 🎉 Status: 100% COMPLETE - All 5 Phases Implemented!
 
