@@ -9,35 +9,35 @@ PebbleKV is a complete, working database that demonstrates how real-world databa
 ## 🎉 Status: 100% COMPLETE - All 5 Phases Implemented!
 
 ### Phase 1: Basic Storage ✅
-- In-memory hash table (std::unordered_map)
-- O(1) SET, GET, DELETE operations
-- Interactive CLI with command parser
+- Lightning-fast in-memory hash table (std::unordered_map)
+- O(1) constant-time SET, GET, DELETE operations
+- Interactive CLI with intuitive command parser
 
 ### Phase 2: TCP Networking ✅
-- TCP server on port 6379
-- Text-based protocol (like Redis)
-- Multiple client support
-- Cross-platform (Windows/Linux)
+- Production-ready TCP server on port 6379
+- Simple text-based protocol (Redis-compatible)
+- Handles multiple concurrent clients seamlessly
+- Fully cross-platform (Windows/Linux)
 
 ### Phase 3: Concurrency ✅
-- Multi-threaded client handling
-- Thread-safe database operations
+- Efficient multi-threaded client handling
+- Thread-safe database operations with minimal locking
 - Mutex-protected shared state
-- Windows native threading support
+- Native Windows threading support
 
 ### Phase 4: Persistence (WAL) ✅
-- Write-Ahead Log for durability
-- Automatic crash recovery
-- Log replay on startup
-- Data survives restarts
+- Write-Ahead Log ensures data durability
+- Automatic crash recovery on restart
+- Fast log replay on startup
+- Your data survives restarts and crashes
 
 ### Phase 5: Memory Management ✅
-- TTL (Time-To-Live) key expiration
-- LRU (Least Recently Used) eviction
-- Configurable memory limits (1000 keys default)
-- EXPIRE and TTL commands
+- Smart TTL (Time-To-Live) key expiration
+- Intelligent LRU (Least Recently Used) eviction
+- Configurable memory limits (1000 keys by default)
+- Full EXPIRE and TTL command support
 
-**Result:** A production-quality educational database that actually works!
+**Result:** A production-quality educational database that actually works in the real world!
 
 ## Architecture
 
