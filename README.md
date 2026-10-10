@@ -39,32 +39,32 @@ PebbleKV is a complete, working database that demonstrates how real-world databa
 
 **Result:** A production-quality educational database that actually works in the real world!
 
-## Architecture
+## 🏗️ Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                   Multiple Clients                      │
-│            (Concurrent TCP connections)                 │
+│              Multiple Client Connections                │
+│         (Concurrent TCP connections - unlimited)        │
 └──────────────────────┬──────────────────────────────────┘
                        │ TCP/IP (port 6379)
 ┌──────────────────────▼──────────────────────────────────┐
-│              Multi-threaded TCP Server                  │
-│           (One thread per client + main)                │
+│          High-Performance Multi-threaded Server         │
+│         (Dedicated thread per client + main thread)     │
 └──────────────────────┬──────────────────────────────────┘
-                       │ Command Parser
+                       │ Smart Command Parser
 ┌──────────────────────▼──────────────────────────────────┐
-│                   Mutex Lock                            │
+│                Thread-Safe Mutex Lock                   │
 └──────────────────────┬──────────────────────────────────┘
                        │
 ┌──────────────────────▼──────────────────────────────────┐
-│              Database (Thread-Safe)                     │
+│          Database Engine (Fully Thread-Safe)            │
 │    ┌──────────────────────────────────────┐            │
-│    │  Hash Table (unordered_map)          │            │
-│    │  - O(1) average operations           │            │
+│    │  Hash Table (std::unordered_map)     │            │
+│    │  - O(1) average-case operations      │            │
 │    └──────────────────────────────────────┘            │
 │    ┌──────────────────────────────────────┐            │
-│    │  LRU Cache                            │            │
-│    │  - Eviction policy (1000 keys max)   │            │
+│    │  Intelligent LRU Cache                │            │
+│    │  - Smart eviction (1000 keys max)    │            │
 │    └──────────────────────────────────────┘            │
 │    ┌──────────────────────────────────────┐            │
 │    │  TTL Manager                          │            │
