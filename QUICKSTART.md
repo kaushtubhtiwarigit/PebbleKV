@@ -1,22 +1,24 @@
-# PebbleKV Quick Start Guide
+# 🚀 PebbleKV Quick Start Guide
 
-## 1. Build
+Get up and running with PebbleKV in just 3 minutes!
+
+## 1. Build the Project
 
 ```batch
 build_server.bat
 ```
 
-This compiles:
-- `pebblekv_server.exe` - The database server
-- `pebblekv_client.exe` - Command-line client
+This compiles two executables:
+- `pebblekv_server.exe` - The main database server
+- `pebblekv_client.exe` - Interactive command-line client
 
-## 2. Start Server
+## 2. Start the Server
 
 ```batch
 pebblekv_server.exe
 ```
 
-You should see:
+You should see startup output like this:
 ```
 PebbleKV v0.5 - Phase 5: Expiration & LRU
 ==========================================
@@ -28,15 +30,15 @@ Multi-client mode enabled (Phase 3)
 Waiting for connections...
 ```
 
-## 3. Connect Client
+## 3. Connect a Client
 
-Open another terminal:
+Open a new terminal window and run:
 
 ```batch
 pebblekv_client.exe
 ```
 
-## 4. Try Commands
+## 4. Try Some Commands
 
 ```
 pebblekv> SET name Alice
